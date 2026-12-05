@@ -5,6 +5,9 @@
 }
 
 main { width: min(100% - 2.5rem, 41rem); margin: 2rem auto 4rem; }
+nav { display: flex; justify-content: flex-end; margin-bottom: .75rem; }
+nav a { padding: .35rem .2rem; }
+.brand span { font-weight: 400; }
 header { display: grid; grid-template-columns: 7.5rem 1fr; align-items: center; gap: 1.25rem; }
 header img { width: 100%; height: auto; border-radius: .45rem; }
 p { margin: .3rem 0 .7rem; }
